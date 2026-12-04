@@ -3,7 +3,10 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 03:31:10 AM 04-12-2026 (BD Time)
-# All channel : 0
+# Last Updated: 04:31:09 PM 04-12-2026 (BD Time)
+# All channel : 1
 #=================================
+
+#EXTINF:-1 tvg-id="tapmad-20376" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796364354540x302.jpg" group-title="Football",Mohammedan SC Ltd vs Bangladesh Police FC - Round 7 - Bangladesh Football League 2026/27
+https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
