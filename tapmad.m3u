@@ -3,7 +3,19 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 08:01:09 AM 05-12-2026 (BD Time)
-# All channel : 0
+# Last Updated: 04:31:15 PM 05-12-2026 (BD Time)
+# All channel : 4
 #=================================
+
+#EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796369074540x302.jpg" group-title="Cricket",Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20380" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796368564540x302.jpg" group-title="Football",Rahamatgonj MFS vs City Club - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20378" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796368435540x302.jpg" group-title="Football",Abahani Ltd. Dhaka vs Bashundhara Kings - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20377" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796368339540x302.jpg" group-title="Football",Brothers Union Ltd vs Arambagh Krira Shangha - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 
